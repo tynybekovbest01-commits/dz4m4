@@ -1,0 +1,19 @@
+{
+  "films": [
+    {
+      "id": "1",
+      "name": "indiana Jons",
+      "year": 2003,
+      "img_preview": "https://www.film.ru/sites/default/files/styles/thumb_1024x450/public/trailers_frame/364342-indiana-jones-raiders-of-the-lost-ark-wallpaper.jpg",
+      "description": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Minima impedit dolor cumque iusto vel quo."
+    },
+    {
+      "id": "bfc7",
+      "name": "acsacas",
+      "year": "1991",
+      "img_preview": "https://images.amcnetworks.com/ifccenter.com/wp-content/uploads/2024/06/terminator2.jpg",
+      "description": "ascsacsac"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

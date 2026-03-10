@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2{
+    text-align: center;
+    margin: 20px;
+}
+
+form {
+    padding: 0 50px;
+    text-align: center;
+}
+
+form input{
+    width: 100%;
+    margin: 10px 0;
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: 1px solid #000;
+}
+
+form button{
+    padding: 10px 15px;
+    background-color: transparent;
+    border: 1px solid #000;
+    border-radius: 10px;
+}
+
+.films-cont{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.kinoCont{
+    width: 100%;
+}
+
+.kinoCont img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
